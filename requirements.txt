@@ -7,3 +7,4 @@ matplotlib>=3.7.0
 seaborn>=0.12.0
 streamlit>=1.25.0
 lxml>=4.9.0
+selenium>=4.15.0
